@@ -1201,6 +1201,7 @@ Web socket 相关库。
 *   [google-api-python-client](https://github.com/google/google-api-python-client)：Python 用的 Google APIs 客户端库。
 *   [gspread](https://github.com/burnash/gspread)：Google 电子表格的 Python API。
 *   [twython](https://github.com/ryanmcgrath/twython)：Twitter API 的封装。
+*   [claw-army/claude-node](https://github.com/claw-army/claude-node)：Python subprocess bridge for Claude Code CLI，给 Python 代码提供通过 stream-json 直接访问 Claude Code 原生能力的方式。
 
 ### DevOps 工具
 
